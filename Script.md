@@ -1,0 +1,1 @@
+[script](https://pastebin.com/raw/Rqg81s6h)
