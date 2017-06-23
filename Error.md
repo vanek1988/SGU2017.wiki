@@ -1,0 +1,14 @@
+0:0:0:0:0:0:0:1 - - [23/Jun/2017:12:08:46 +0300] "GET /findYorEvent HTTP/1.1" 302 - http-bio-8080-exec-1 0
+0:0:0:0:0:0:0:1 - - [23/Jun/2017:12:08:46 +0300] "GET /findYorEvent/ HTTP/1.1" 404 977 http-bio-8080-exec-2 47
+0:0:0:0:0:0:0:1 - - [23/Jun/2017:12:13:34 +0300] "GET /findYorEvent HTTP/1.1" 302 - http-bio-8080-exec-1 0
+0:0:0:0:0:0:0:1 - - [23/Jun/2017:12:13:34 +0300] "GET /findYorEvent/ HTTP/1.1" 404 977 http-bio-8080-exec-2 33
+0:0:0:0:0:0:0:1 - - [23/Jun/2017:12:18:25 +0300] "GET /findYorEvent HTTP/1.1" 302 - http-bio-8080-exec-1 0
+0:0:0:0:0:0:0:1 - - [23/Jun/2017:12:18:25 +0300] "GET /findYorEvent/ HTTP/1.1" 404 977 http-bio-8080-exec-2 25
+0:0:0:0:0:0:0:1 - - [23/Jun/2017:12:18:32 +0300] "GET / HTTP/1.1" 404 - http-bio-8080-exec-3 0
+127.0.0.1 - - [23/Jun/2017:12:18:56 +0300] "PUT /manager/text/deploy?path=%2FfindYorEvent HTTP/1.1" 404 - http-bio-8080-exec-5 0
+127.0.0.1 - - [23/Jun/2017:12:23:06 +0300] "PUT /manager/html/deploy?path=%2FfindYorEvent HTTP/1.1" 404 - http-bio-8080-exec-7 0
+0:0:0:0:0:0:0:1 - - [23/Jun/2017:12:31:44 +0300] "GET / HTTP/1.1" 404 - http-bio-8080-exec-9 0
+127.0.0.1 - - [23/Jun/2017:12:33:22 +0300] "PUT /manager/test/deploy?path=%2FfindYorEvent&update=true HTTP/1.1" 404 - http-bio-8080-exec-1 0
+0:0:0:0:0:0:0:1 - - [23/Jun/2017:12:33:46 +0300] "GET /manager/test/deploy?path=%2FfindYorEvent&update=true HTTP/1.1" 404 - http-bio-8080-exec-3 0
+127.0.0.1 - - [23/Jun/2017:12:39:52 +0300] "PUT /manager/test/deploy?path=%2FfindYorEvent HTTP/1.1" 404 - http-bio-8080-exec-1 0
+127.0.0.1 - - [23/Jun/2017:12:41:30 +0300] "PUT /deploy?path=%2FfindYorEvent HTTP/1.1" 404 - http-bio-8080-exec-3 0
